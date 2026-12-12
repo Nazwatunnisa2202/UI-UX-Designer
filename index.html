@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nazwatun Nisaa - UI/UX Designer</title>
+    <style>
+/* ===== DASAR ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3a2a30;
+    line-height: 1.6;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #dd6a82;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== PROFILE / HERO ===== */
+.hero {
+    background-color: #fbd5de;
+    padding: 45px 20px 60px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #fdeaf0;
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.profile p {
+    font-size: 16px;
+    color: #7a5560;
+}
+
+
+/* ===== ABOUT ===== */
+.about {
+    background-color: #fff2f5;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-box {
+    flex: 1;
+    text-align: center;
+    font-size: 15px;
+}
+
+
+/* ===== PORTFOLIO ===== */
+.portfolio {
+    background-color: #fbd5de;
+}
+
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 230px;
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 14px;
+    background-color: #fbd5de;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 8px 24px;
+    margin-bottom: 4px;
+    background-color: #dd6a82;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.card-btn:hover {
+    background-color: #c9556e;
+}
+
+
+/* ===== CONTACT ===== */
+.contact {
+    background-color: #fff2f5;
+    padding-bottom: 90px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #f2c4d0;
+    border-radius: 3px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    color: #3a2a30;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #dd6a82;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 3px;
+    background-color: #dd6a82;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #c9556e;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #dd6a82;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 20px;
+    font-size: 14px;
+}
+
+
+/* ===== HP / LAYAR KECIL ===== */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">NAZWATUN NISA'I LUTHFIAH</div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- PROFILE -->
+    <section class="hero" id="home">
+        <div class="profile">
+
+            <img
+                src="data:image/jpeg;base64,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"
+                alt="Foto profil"
+                class="profile-photo"
+            >
+
+            <h1>Nazwatun Nisaa</h1>
+
+            <p>UI/UX Designer</p>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <div class="about-box">
+                <p>
+                    Halo! Perkenalkan, nama saya Nazwatun Nisaa.
+                    Saya adalah mahasiswa Sistem Informasi yang
+                    tertarik pada desain tampilan aplikasi dan
+                    website. Saya suka membuat desain yang rapi
+                    dan mudah digunakan.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <p>
+                    Saya ingin terus belajar dan mengembangkan
+                    kemampuan di bidang UI/UX, supaya bisa
+                    membuat produk digital yang bagus dilihat
+                    dan nyaman dipakai oleh penggunanya.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+
+        <h2>My Portfolio</h2>
+
+        <div class="portfolio-container">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600"
+                    alt="E-Commerce App"
+                >
+
+                <h3>E-Commerce App</h3>
+
+                <a href="#" class="card-btn">Lihat Detail</a>
+            </div>
+
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
+                    alt="Banking Dashboard"
+                >
+
+                <h3>Banking Dashboard</h3>
+
+                <a href="#" class="card-btn">Lihat Detail</a>
+            </div>
+
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600"
+                    alt="Health and Wellness App"
+                >
+
+                <h3>Health &amp; Wellness App</h3>
+
+                <a href="#" class="card-btn">Lihat Detail</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form class="contact-form" id="contactForm">
+
+            <label for="nama">Nama</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama Anda"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Masukkan email Anda"
+                required
+            >
+
+            <label for="pesan">Pesan</label>
+            <textarea
+                id="pesan"
+                rows="5"
+                placeholder="Tuliskan pesan Anda..."
+                required
+            ></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nazwatun Nisaa.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Ganti dengan email asli
+        const emailTujuan = "nazwatunnisaa@gmail.com";
+
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nama = document.getElementById("nama").value;
+            const email = document.getElementById("email").value;
+            const pesan = document.getElementById("pesan").value;
+
+            const subject = encodeURIComponent(
+                "Pesan dari " + nama
+            );
+
+            const body = encodeURIComponent(
+                "Nama: " + nama +
+                "\nEmail: " + email +
+                "\nPesan: " + pesan
+            );
+
+            window.location.href =
+                "mailto:" + emailTujuan +
+                "?subject=" + subject +
+                "&body=" + body;
+        });
+    </script>
+
+</body>
+</html>
